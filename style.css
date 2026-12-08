@@ -1,0 +1,14 @@
+body {
+   background-color: blue;
+   font-family: 'Times New Roman', Times, serif;
+   margin:100px;
+   color: white;
+   text-align: center;
+   
+}
+p{
+   background-color: black;
+   color: blue;
+   font-size: 20px;
+   padding: auto;
+}
